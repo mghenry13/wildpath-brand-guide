@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WildPath — Brand Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/deck.css">
+<link rel="stylesheet" href="css/slides.css">
+</head>
+<body>
+
+<!-- ===== reusable logo marks (the two real options) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark-clean" viewBox="0 56.247 81.445 62.753">
+    <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M 53.569 74.141 C 52.911 76.654 50.557 79.844 45.848 82.112 C 41.523 84.259 37.415 84.687 36.593 87.325 C 36.209 88.492 36.428 90.206 38.017 91.187 C 39.66 92.23 41.248 92.538 42.452 92.842 C 46.778 94.193 50.338 96.462 50.284 101.181 C 50.174 107.926 43.658 110.255 42.344 111.177 C 40.701 112.22 36.539 114.243 36.484 118.532 C 36.484 119.268 36.977 120.065 37.688 120.067 L 74.105 120.067 C 76.515 119.945 77.993 117.124 77.062 114.362 L 53.569 74.141 Z"/>
+    <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M 50.064 68.5 L 43.985 58.322 C 42.234 55.869 38.455 55.377 36.209 58.198 L 3.407 114.058 C 2.093 116.509 3.627 120.067 6.365 120.067 L 24.874 120.067 C 25.914 120.067 26.024 119.759 26.572 117.552 C 28.16 112.523 31.938 109.458 36.265 107.557 C 39.55 106.084 43.383 104.676 43.658 102.529 C 44.26 98.665 39.933 97.747 37.908 96.704 C 34.074 94.927 32.103 93.147 32.103 88.918 C 32.103 84.195 36.593 82.358 39.331 81.252 C 43.274 79.721 46.559 78.616 48.312 76.591 C 49.791 75.122 51.379 72.24 50.064 68.5 Z"/>
+  </symbol>
+  <symbol id="mark-hand" viewBox="15 97.873 53.156 48.727">
+    <path fill="currentColor" d="M40.945 119.598c2.025-0.696 5.695-1.898 6.708-3.29 0.949-1.202 1.519-2.974 0-5.695-1.392-2.215-2.468-3.607-3.227-5.379-0.506-1.329-1.835-1.709-2.848-1.519-1.709 0.253-2.531 1.329-2.911 2.278-0.38 0.823-0.443 1.455-1.645 3.354l-3.67 5.442c-1.519 2.278-2.848 4.43-4.304 7.088-1.582 2.911-2.595 4.303-4.303 6.897-2.025 3.164-3.227 5.885-4.429 7.531-1.329 2.088-2.974 3.354-2.721 5.062 0.127 1.012 0.949 1.898 2.467 1.962 1.139 0.063 2.341-0.19 3.544-0.316 3.227-0.316 6.202 0.316 7.91 0.063 1.835-0.316 1.898-1.772 2.532-3.228 0.949-1.772 2.658-3.101 5.885-4.113 2.025-0.696 4.177-1.582 4.176-3.48 0-1.076-1.202-2.278-3.1-2.785-1.645-0.57-2.468-1.076-3.354-2.341-0.57-0.886-0.823-2.278-0.38-3.797 0.949-2.405 2.405-3.227 3.67-3.734z"/>
+    <path fill="currentColor" d="M 40.755 142.823 C 41.641 142.949 43.603 142.696 45.755 142.633 C 48.033 142.57 50.311 142.759 52.399 142.696 C 54.361 142.696 55.816 142.633 57.145 142.57 C 58.474 142.506 60.246 142.633 61.575 142.759 C 63.157 142.823 64.486 142.253 65.055 140.861 C 65.688 138.899 63.853 138.077 62.904 136.305 L 61.638 133.837 C 60.246 130.926 59.55 129.787 57.525 126.496 C 56.07 124.091 54.867 122.003 53.348 118.08 C 52.526 115.928 51.538 114.498 50.462 115.954 C 49.893 117.03 49.172 117.51 48.223 118.206 C 46.008 119.852 42.527 120.358 40.755 121.687 C 40.123 122.13 39.553 122.763 39.553 123.522 C 39.616 124.724 40.945 125.42 42.148 125.8 C 43.983 126.433 45.375 126.876 46.451 127.762 C 47.653 128.711 48.539 130.04 48.476 131.938 C 48.286 134.343 46.514 135.798 45.312 136.431 C 42.844 138.013 41.135 138.52 40.059 140.165 C 39.553 141.051 38.794 142.506 40.755 142.823 Z"/>
+  </symbol>
+</svg>
+
+<div class="progress" id="progress"></div>
+
+<div class="deck" id="deck">
+
+  <!-- ============================ 1 · COVER ============================ -->
+  <section class="slide is-active" data-title="Cover">
+    <div class="pad cover">
+      <div class="topline rise">
+        <span class="badge">WildPath · Brand Guide v1</span>
+        <span class="badge">Outdoor physical therapy · Portland</span>
+      </div>
+      <h1 class="wm-mask rise">Wild Path</h1>
+      <svg class="contour rise" viewBox="0 0 540 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M2 18 C 70 18, 96 6, 150 6 S 250 20, 312 20 S 430 5, 490 7 538 13 538 13" stroke="#C9AE6B" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <p class="tag rise">Outdoor physical therapy, designed to get you<br>back doing <b>what you love.</b></p>
+      <div class="footline rise">
+        <span class="l">Prepared for <b>Brian Yellin, DPT</b> &nbsp;·&nbsp; The WildPath brand, start to finish</span>
+        <span class="r">— Built by Michael Henry, June 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 2 · HOW TO READ ============================ -->
+  <section class="slide" data-title="How to read this">
+    <div class="pad">
+      <div class="howto">
+        <div class="rise">
+          <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Welcome · How to read this</span></div>
+          <h2 class="h2 sm" style="margin-top:12px">What You're Looking At</h2>
+          <p class="intro">This is WildPath — the brand I built for you, end to end. The next twenty minutes cover what it <b>says</b>, who it's <b>for</b>, how it <b>sounds</b>, and how it <b>looks</b> — and the reasoning behind every call, so you can defend it and run with it. We finish at the one decision that's yours to make.</p>
+          <p class="script-note" style="font-size:1.5rem; margin-top:18px">— Start at the trailhead.</p>
+        </div>
+        <div class="route rise">
+          <div class="stop"><div class="node">1</div><div><h4>The Strategy</h4><p>What WildPath is, who it's for, and how we say it.</p></div></div>
+          <div class="stop"><div class="node">2</div><div><h4>The Voice</h4><p>How it sounds out loud — warm, plain, invitational.</p></div></div>
+          <div class="stop"><div class="node">3</div><div><h4>The Identity</h4><p>Logo, color, type, icons, and the contour system.</p></div></div>
+          <div class="stop"><div class="node">4</div><div><h4>The Photography — &amp; Your Decision</h4><p>How we shoot it, and which website becomes WildPath.</p></div></div>
+        </div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · Contents</div>
+    </div>
+  </section>
+
+  <!-- ============================ 3 · POSITIONING (ink) ============================ -->
+  <section class="slide ink" data-title="Positioning">
+    <div class="pad positioning">
+      <div class="eyebrow-row rise"><span class="tick"></span><span class="kicker">Strategy · Positioning</span></div>
+      <h2 class="big rise" style="margin-top:18px">Physical therapy, reimagined as a guide service.</h2>
+      <p class="sub rise">Outdoor PT centered on the terrain of Mt. Tabor — helping uphill athletes and outdoorsy humans stay confident and capable.</p>
+      <div class="pull rise">
+        <p style="font-size:1.12rem; line-height:1.55">What you're really selling is a <b>guided return to participation</b> — the confidence that someone's adventures aren't over, and a guide in their corner to help them keep saying <b>yes</b> to the trail, the climb, the ski, the surf.</p>
+      </div>
+      <span class="sig rise">— The injury is how they arrive, rarely the destination.</span>
+      <div class="slidemark">WildPath Brand Guide · Positioning</div>
+    </div>
+  </section>
+
+  <!-- ============================ ORIGIN STORY ============================ -->
+  <section class="slide" data-title="Why WildPath exists">
+    <div class="pad">
+      <div class="origin">
+        <figure class="photo rise"><img src="assets/img/portrait.jpg" alt="Brian Yellin, DPT"><span class="ptag">Mt. Tabor, Portland</span></figure>
+        <div class="story rise">
+          <div class="eyebrow-row"><span class="tick"></span><span class="kicker">The why · Brian Yellin, DPT</span></div>
+          <h2 class="h2 sm">Why WildPath Exists</h2>
+          <p>"I live next to Mt. Tabor, and I've always thought it's backwards that active people get forced into clinical rooms to solve real-world problems. After 15 years in the clinic, I built a small studio for when we need to zoom in — but the heart of WildPath is movement <span class="uline">outside</span>, where your sport actually happens. I'm a guide. I'm here to walk beside you, not to walk you."</p>
+          <div class="cred"><span>Doctor of Physical Therapy · Pacific University, 2010</span><span>15 years acute-care PT</span><span>Lifelong PNW adventurer — run · ski · surf · ride</span></div>
+          <span class="sig">— Re-learning to play smarter, not harder, after 40.</span>
+        </div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · The why</div>
+    </div>
+  </section>
+
+  <!-- ============================ 4 · LITERAL 1/2 ============================ -->
+  <section class="slide" data-title="Why I write it literally">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Strategy · The approach</span></div>
+        <h2 class="h2 sm">Why I Wrote It Literally</h2>
+        <p class="intro">I'm a literal marketer. Across this brand I say — plainly — <b>what WildPath is, who you are, and who you help.</b> Not what it vaguely evokes. That's a choice, not a lack of imagination. Here's the why:</p>
+      </div>
+      <div class="reasons rise">
+        <div class="reason"><div class="rn">1</div><div><h4>The buyer is in quiet grief, not solving a riddle.</h4><p>Someone afraid their adventures are over doesn't want to decode poetry. They want to know, in five seconds, "is this for me?" Clarity is the kindness here.</p></div></div>
+        <div class="reason"><div class="rn">2</div><div><h4>Clear out-converts clever.</h4><p>"Outdoor physical therapy on Mt. Tabor, for active people who want to stay capable" beats any aspirational tagline — because it answers the only question that matters: what is it, and is it for me?</p></div></div>
+        <div class="reason"><div class="rn">3</div><div><h4>You have to be able to say it.</h4><p>A brand you can repeat at a trailhead — what it is, who it's for — spreads. Word of mouth runs on plain language, not slogans. Literal is what makes it portable.</p></div></div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · The approach</div>
+    </div>
+  </section>
+
+  <!-- ============================ 5 · CLEAR NOT CLEVER ============================ -->
+  <section class="slide" data-title="Clear, not clever">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Strategy · The approach</span></div>
+        <h2 class="h2 sm">Clear, Not Clever</h2>
+        <p class="intro">Same brand, two ways to say it. We chose the right column every time.</p>
+      </div>
+      <div class="compare rise">
+        <div class="chead"><span>What we avoided</span><span></span><span class="r">What WildPath says</span></div>
+        <div class="crow"><div class="was"><s>Rediscover your limitless potential.</s></div><div class="arrow">→</div><div class="now">Outdoor physical therapy, designed to get you back doing what you love.</div></div>
+        <div class="crow"><div class="was"><s>Elevate your journey to peak vitality.</s></div><div class="arrow">→</div><div class="now">It's just me, Brian. I take your fit call, I meet you on the trail, I answer your texts.</div></div>
+        <div class="crow"><div class="was"><s>Where movement meets mindfulness.</s></div><div class="arrow">→</div><div class="now">We take the work outside — onto the hills, stairs, and roots your body actually has to handle.</div></div>
+        <div class="crow"><div class="was"><s>Unlock a stronger you.</s></div><div class="arrow">→</div><div class="now">You're already enough. Let's get you back to the places that make you feel alive.</div></div>
+      </div>
+      <p class="foot-note rise"><b>The left column could be any wellness brand.</b> The right could only be WildPath.</p>
+      <div class="slidemark">WildPath Brand Guide · The approach</div>
+    </div>
+  </section>
+
+  <!-- ============================ 6 · AUDIENCE ============================ -->
+  <section class="slide" data-title="Who it's for">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Strategy · Audience</span></div>
+        <h2 class="h2 sm">Who It's For &amp; Who It Isn't</h2>
+      </div>
+      <div class="cols2 rise">
+        <div class="pn pos">
+          <div class="pn-h"><span class="mark-i">✓</span> Who it's for</div>
+          <ul>
+            <li>Active, outdoorsy people — runners, skiers, cyclists, surfers, hikers, multi-sport "uphill athletes"</li>
+            <li>The 35+ "aging adventurer" feeling a quiet grief about losing part of themselves — and refusing to give it up</li>
+            <li>Someone back from injury, or stuck in the flare-up loop, who wants a plan they'll actually follow</li>
+            <li>Someone with a meaningful goal on the calendar — a race, a permit, a trip</li>
+            <li>Someone who wants a <b>guide, not a savior</b> — curious, ready to participate</li>
+          </ul>
+        </div>
+        <div class="pn neg">
+          <div class="pn-h"><span class="mark-i">✕</span> Who it's not for</div>
+          <ul>
+            <li>People who want a quick, transactional clinic visit or passive treatment on a table</li>
+            <li>People who want an insurance-style PT experience</li>
+            <li>People who want a guaranteed quick fix over a curious, collaborative process</li>
+            <li>People who prefer rigid protocols to problem-solving</li>
+            <li>People who want to hand over responsibility for their own outcome</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout rise"><span class="ci">🧭</span><p><b>The strongest predictor of fit isn't the sport — it's mindset.</b> A meaningful goal, curiosity, and a willingness to value participation over perfection.</p></div>
+      <div class="slidemark">WildPath Brand Guide · Audience</div>
+    </div>
+  </section>
+
+  <!-- ============================ THE MEMBERSHIP ============================ -->
+  <section class="slide" data-title="The membership">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">The offer · Membership</span></div>
+        <h2 class="h2 sm">How Membership Works</h2>
+        <p class="intro">WildPath runs on a monthly membership, so progress isn't limited to a single appointment — a relationship, not a punch card. <b>Deeper connection with fewer members.</b></p>
+      </div>
+      <div class="memb-grid rise">
+        <div class="memb"><span class="mi"><i class="ph ph-mountains"></i></span><div><h4>Outdoor + studio sessions</h4><p>Sessions on Mt. Tabor, with studio visits when we need precision.</p></div></div>
+        <div class="memb"><span class="mi"><i class="ph ph-path"></i></span><div><h4>A plan for your sport &amp; week</h4><p>A movement + training plan built around what you do and your real schedule.</p></div></div>
+        <div class="memb"><span class="mi"><i class="ph ph-chat-circle-dots"></i></span><div><h4>Between-session support</h4><p>Text check-ins, tweaks, and accountability — it's me who answers, not a front desk.</p></div></div>
+        <div class="memb"><span class="mi"><i class="ph ph-trend-up"></i></span><div><h4>Return-to-sport progressions</h4><p>Confidence-building steps back to the trail, slope, or route you love.</p></div></div>
+      </div>
+      <div class="memb-cta rise">
+        <span class="mc-l"><b>Because it's just me, the roster is capped</b> — when it fills, the waitlist opens. No pricing on the page; we cover it on the call.</span>
+        <span class="mc-btn">Book a free fit call →</span>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · The offer</div>
+    </div>
+  </section>
+
+  <!-- ============================ 7 · MESSAGING MAP ============================ -->
+  <section class="slide" data-title="Messaging map">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Strategy · Messaging</span></div>
+        <h2 class="h2 sm">Five Things We Say</h2>
+      </div>
+      <div class="mlist rise">
+        <div class="mrow"><div class="no">1</div><div class="mt">Outdoor-first, on real terrain<em>We take the work outside — onto the ground your body actually has to handle.</em></div><div class="mp">Sessions on Mt. Tabor · real forces vs. a treadmill and blue foam pads.</div></div>
+        <div class="mrow"><div class="no">2</div><div class="mt">A guide, not a fixer<em>The injury is how you arrive, not the destination. A great guide sets the pace and makes it your journey.</em></div><div class="mp">15 yrs acute-care PT · inspired by backcountry ski guides — the less they do, the more it's your trip.</div></div>
+        <div class="mrow"><div class="no">3</div><div class="mt">Membership = support between sessions<em>Progress is built between appointments — a monthly relationship, not a punch card.</em></div><div class="mp">Concierge membership capped at ~30 · text access + plan tweaks + return-to-sport progressions.</div></div>
+        <div class="mrow"><div class="no">4</div><div class="mt">Zoom out — the movement detective<em>We look at what's driving the pattern, not just where it hurts.</em></div><div class="mp">Doctor of Physical Therapy, Pacific University · plans built around your sport, terrain, and real week.</div></div>
+        <div class="mrow"><div class="no">5</div><div class="mt">You're already enough<em>Not about being behind or broken — about staying connected to what you love.</em></div><div class="mp"><b>Chris</b> came back from an SI-joint injury → won his age group in his first 50K. <b>Deb</b> made her John Muir Trail permit.</div></div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · Messaging</div>
+    </div>
+  </section>
+
+  <!-- ============================ TESTIMONIALS ============================ -->
+  <section class="slide" data-title="In their words">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Proof · In their words</span></div>
+        <h2 class="h2 sm">In Their Words</h2>
+      </div>
+      <div class="tm-grid rise">
+        <div class="tm">
+          <p class="quote">Brian figured out what was going on with my SI joint when nothing else was working, and got me back to trail running. Since then I entered my first 50K — and won my age group. He's a runner, skier, and surfer himself, so he gets what I'm trying to do as my body ages.</p>
+          <div class="who"><img src="assets/img/tm-Chris.jpg" alt="Chris R."><div><div class="nm">Chris R.</div><div class="rl">Trail runner · first 50K, age-group win</div></div></div>
+        </div>
+        <div class="tm">
+          <p class="quote">I felt like Brian truly understood my injury in a way no other PT really had before. You could tell he had really thought and prepared specific exercises for me — and having someone to talk through the pains and stress I was putting on my body was just so extremely helpful.</p>
+          <div class="who"><img src="assets/img/tm-David.jpg" alt="David P."><div><div class="nm">David P.</div><div class="rl">Distance runner</div></div></div>
+        </div>
+      </div>
+      <div class="tm-note rise">More members' stories join as their permissions clear — always shown with names and faces, never anonymized.</div>
+      <div class="slidemark">WildPath Brand Guide · Proof</div>
+    </div>
+  </section>
+
+  <!-- ============================ 8 · VOICE & TONE ============================ -->
+  <section class="slide" data-title="Voice & tone">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Voice · Tone</span></div>
+        <h2 class="h2 sm">How It Sounds</h2>
+        <p class="intro"><b>Calm · Curious · Inviting · Authentic · Outdoorsy</b> — more adventure journal and campfire than clinic and performance lab.</p>
+      </div>
+      <div class="cols2 rise" style="gap:24px">
+        <div class="pn pos">
+          <div class="pn-h"><span class="mark-i">✓</span> What it sounds like</div>
+          <ul>
+            <li>Warm and outdoorsy, like a guide at the trailhead</li>
+            <li>Plain-spoken and specific (8th–10th grade reading level)</li>
+            <li>Invitational — "let's get curious and figure it out together"</li>
+            <li>Story-driven and human; nature feels bigger than the person</li>
+          </ul>
+        </div>
+        <div class="pn neg">
+          <div class="pn-h"><span class="mark-i">✕</span> What it avoids</div>
+          <ul>
+            <li>Anything that makes someone feel broken, behind, or weak</li>
+            <li>Clinical, jargon-heavy, diagnosis-first language</li>
+            <li>"Be more badass" hardcore outdoor-bro marketing</li>
+            <li>Woo-woo, over-promising, or guaranteed-outcome claims</li>
+          </ul>
+        </div>
+      </div>
+      <div class="wordbank rise">
+        <div class="wb"><h4>Words to use</h4><div class="pills"><span class="pill use">participation</span><span class="pill use">capability</span><span class="pill use">guide</span><span class="pill use">terrain</span><span class="pill use">trailhead</span><span class="pill use">play</span><span class="pill use">curiosity</span><span class="pill use">belonging</span><span class="pill use">adventure</span><span class="pill use">friluftsliv</span><span class="pill use">reimagined</span></div></div>
+        <div class="wb"><h4>Words to avoid</h4><div class="pills"><span class="pill avoid">patient</span><span class="pill avoid">protocol</span><span class="pill avoid">corrective exercise</span><span class="pill avoid">diagnosis</span><span class="pill avoid">co-pay</span><span class="pill avoid">prescription</span><span class="pill avoid">specialist/expert</span><span class="pill avoid">insurance</span></div></div>
+      </div>
+      <div class="threelines rise">
+        <div>Let's explore what's possible.</div>
+        <div>You're already enough — let's get you back to the places that make you feel alive.</div>
+        <div>The goal isn't perfection. The goal is participation.</div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · Voice</div>
+    </div>
+  </section>
+
+  <!-- ============================ 9 · SCARCITY ============================ -->
+  <section class="slide" data-title="Scarcity, said honestly">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Strategy · Scarcity</span></div>
+        <h2 class="h2 sm">Scarce, Said Honestly</h2>
+        <p class="intro">WildPath really is scarce — one guide, finite hours. We tell that truth as <b>care</b>, never as a sales tactic.</p>
+      </div>
+      <div class="princ rise">
+        <div class="card"><div class="ct"><span class="ph">◆</span> Structural, not promotional</div><p>The reason is always personal: "Because it's just me, I keep the roster small — it's how I keep this personal."</p></div>
+        <div class="card"><div class="ct"><span class="ph">◆</span> No countdowns</div><p>"A limited number of members," never "only 3 spots left." Numbers read like a funnel and clash with the no-pressure promise.</p></div>
+        <div class="card"><div class="ct"><span class="ph">◆</span> The waitlist is the pressure valve</div><p>When it fills, a waitlist proves demand while softening pressure — nobody's shut out, just queued.</p></div>
+        <div class="card"><div class="ct"><span class="ph">◆</span> One CTA, always true</div><p>"Book a fit call and we'll see if it's a fit." It stays honest whether the roster is open or full.</p></div>
+      </div>
+      <div class="callout rise" style="margin-top:16px"><span class="ci">⏳</span><p><b>Future state:</b> when Brian truly fills up, the site switches to "Currently full — join the waitlist." The most powerful scarcity message is the real one.</p></div>
+      <div class="slidemark">WildPath Brand Guide · Scarcity</div>
+    </div>
+  </section>
+
+  <!-- ============================ 13 · PALETTE ============================ -->
+  <section class="slide" data-title="The palette">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · Color</span></div>
+        <h2 class="h2 sm">The Palette</h2>
+      </div>
+      <div class="palette rise">
+        <div class="pcol"><div class="sw" style="background:#FBF7EE"></div><div class="pnm">Yellow White</div><div class="px">#FBF7EE</div><div class="pr">The ground</div></div>
+        <div class="pcol"><div class="sw" style="background:#21201D"></div><div class="pnm">Ink</div><div class="px">#21201D</div><div class="pr">Type &amp; wordmark</div></div>
+        <div class="pcol"><div class="sw" style="background:#F3E0B2"></div><div class="pnm">Cream Sand</div><div class="px">#F3E0B2</div><div class="pr">Warm bands</div></div>
+        <div class="pcol"><div class="sw" style="background:#655D56"></div><div class="pnm">Trail Taupe</div><div class="px">#655D56</div><div class="pr">Quiet text</div></div>
+        <div class="pcol"><div class="sw" style="background:#C9AE6B"></div><div class="pnm">Gold Ochre</div><div class="px">#C9AE6B</div><div class="pr">The accent</div></div>
+        <div class="pcol"><div class="sw" style="background:#E7A99E"></div><div class="pnm">Clay Pink</div><div class="px">#E7A99E</div><div class="pr">The human note</div></div>
+      </div>
+      <div class="palette-rule rise"><span class="dot"></span><span><b>The rule:</b>&nbsp; white and airy is the ground. Warm tones are accents, never fields — ink carries the type, and color is rationed so it always means something.</span></div>
+      <div class="slidemark">WildPath Brand Guide · Color</div>
+    </div>
+  </section>
+
+  <!-- ============================ 14 · WHY THESE COLORS ============================ -->
+  <section class="slide" data-title="Why these colors">
+    <div class="pad colors">
+      <div class="head rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · Color reasoning</span></div>
+        <h2 class="h2">Why These Colors</h2>
+        <p class="lead">The palette is built to feel like <span class="uline">warm paper and open trail</span> — calm first, with a single ember of warmth. Every color earns its place.</p>
+      </div>
+      <div class="grid rise">
+        <div class="swatch"><span class="chip" style="background:#FBF7EE"></span><div><div class="name">Yellow White</div><div class="meta">#FBF7EE · the ground</div><div class="why">Not white — <em>warm</em> white. It reads like paper and natural light, so the page settles your nervous system the moment it loads. The Scandinavian breathing room is the point.</div></div></div>
+        <div class="swatch"><span class="chip" style="background:#21201D"></span><div><div class="name">Ink</div><div class="meta">#21201D · the type</div><div class="why">A soft near-black, never pure #000. Pure black on warm paper feels harsh and clinical — exactly what we're avoiding. Ink keeps contrast high but human.</div></div></div>
+        <div class="swatch"><span class="chip" style="background:#F3E0B2"></span><div><div class="name">Cream Sand</div><div class="meta">#F3E0B2 · warm bands</div><div class="why">Warmth without leaving nature — dried grass, late light. It carries the occasional section band, so the brand never depends on the accent to feel warm.</div></div></div>
+        <div class="swatch"><span class="chip" style="background:#655D56"></span><div><div class="name">Trail Taupe</div><div class="meta">#655D56 · quiet text</div><div class="why">The dirt-and-bark neutral for captions and quiet details. It recedes on purpose so the ink leads and the page stays calm.</div></div></div>
+        <div class="swatch"><span class="chip" style="background:#C9AE6B"></span><div><div class="name">Gold Ochre</div><div class="meta">#C9AE6B · the accent</div><div class="why">The single ember — national-park-poster gold. Used sparingly on a path underline, a hover, one highlight, so it always feels special and never decorative.</div></div></div>
+        <div class="swatch"><span class="chip" style="background:#E7A99E"></span><div><div class="name">Clay Pink</div><div class="meta">#E7A99E · the human note</div><div class="why">Skin, sunrise, a flush of life — the one warm human moment per view. It's the color that quietly says WildPath is about people, not just landscapes.</div></div></div>
+      </div>
+      <div class="rule-note rise"><span class="dot"></span><span><b>The rule:</b>&nbsp; white and airy. The warm tones are accents, not fields — ink carries the type, and color is rationed so it always means something.</span></div>
+      <div class="slidemark">WildPath Brand Guide · Color</div>
+    </div>
+  </section>
+
+  <!-- ============================ 15 · TYPOGRAPHY ============================ -->
+  <section class="slide" data-title="Typography">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · Type</span></div>
+        <h2 class="h2 sm">Typography</h2>
+      </div>
+      <div class="specimens rise">
+        <div class="spec">
+          <div class="sample"><span class="s-mountain">Wild Path</span></div>
+          <div class="info"><h4>MADE Mountain</h4><div class="role">Display &amp; logotype</div><p>The wordmark and headline face. Chunky, warm, 70s national-park poster. Large sizes only — the logo, H1, the occasional H2. Never small text.</p></div>
+        </div>
+        <div class="spec">
+          <div class="sample"><span class="s-hanken">Aa Gg Rr 0123<small>The quick brown fox runs the forest trail at first light.</small></span></div>
+          <div class="info"><h4>Hanken Grotesk</h4><div class="role">Everything else</div><p>Body, UI, buttons, captions. A warm humanist grotesk — friendly and highly readable at small sizes, and it pairs cleanly with Mountain's chunk.</p></div>
+        </div>
+        <div class="spec">
+          <div class="sample"><span class="s-caveat">— let's explore what's possible.</span></div>
+          <div class="info"><h4>Caveat</h4><div class="role">The handwritten accent</div><p>The trail-journal voice. Used sparingly — the footer manifesto and the odd signature line. Never UI or paragraphs.</p></div>
+        </div>
+      </div>
+      <p class="foot-note rise" style="margin-top:14px"><b>The system is contrast:</b> chunky display moments against quiet body type, with one warm handwritten note per moment.</p>
+      <div class="slidemark">WildPath Brand Guide · Type</div>
+    </div>
+  </section>
+
+  <!-- ============================ 10 · THE LOGO (two options) ============================ -->
+  <section class="slide" data-title="The logo">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · Logo</span></div>
+        <h2 class="h2 sm">The Logo: Two Options</h2>
+        <p class="intro">One mark: a mountain with a path threading up through it. Two drawings of it — pick the personality that feels most like WildPath.</p>
+      </div>
+      <div class="logo-opts rise">
+        <div class="logo-card">
+          <div class="lockup">
+            <svg class="mark" style="width:84px;height:84px;color:#E7A99E"><use href="#mark-clean"/></svg>
+            <span class="wp">Wild Path</span>
+            <span class="tl">Outdoor Physical Therapy</span>
+          </div>
+          <div class="label"><span class="opt">Option 1</span> · Clean<span>Geometric and precise. Confident, modern, scales down to a favicon without losing itself.</span></div>
+        </div>
+        <div class="logo-card">
+          <div class="lockup">
+            <svg class="mark" style="width:84px;height:84px;color:#E7A99E"><use href="#mark-hand"/></svg>
+            <span class="wp">Wild Path</span>
+            <span class="tl">Outdoor Physical Therapy</span>
+          </div>
+          <div class="label"><span class="opt">Option 2</span> · Hand-drawn<span>Warmer and more human — a touch of the trail journal. Reads hand-made, less corporate.</span></div>
+        </div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · Logo</div>
+    </div>
+  </section>
+
+  <!-- ============================ 11 · LOGO PLACEMENTS ============================ -->
+  <section class="slide" data-title="Logo placements">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · Logo</span></div>
+        <h2 class="h2 sm">Logo Placements</h2>
+        <p class="intro">One mark, many jobs. The lockups it lives in across the site, social, and print.</p>
+      </div>
+      <div class="place-grid rise">
+        <div class="place"><span class="cap">Primary · horizontal</span>
+          <div class="row"><svg class="mark" style="width:50px;height:50px"><use href="#mark-clean"/></svg>
+            <div style="text-align:left"><div class="wp" style="font-size:1.7rem">Wild Path</div><div class="tl" style="font-size:1rem">Outdoor Physical Therapy</div></div></div>
+        </div>
+        <div class="place"><span class="cap">Stacked</span>
+          <svg class="mark" style="width:46px;height:46px"><use href="#mark-clean"/></svg>
+          <div class="wp" style="font-size:1.7rem">Wild Path</div>
+        </div>
+        <div class="place"><span class="cap">Wordmark only</span>
+          <div class="wp" style="font-size:2.1rem">Wild Path</div>
+          <div class="tl" style="font-size:1rem">Outdoor Physical Therapy</div>
+        </div>
+        <div class="place"><span class="cap">Mark only · app / favicon</span>
+          <svg class="mark" style="width:64px;height:64px"><use href="#mark-clean"/></svg>
+        </div>
+        <div class="place"><span class="cap">Inline · nav</span>
+          <div class="row"><svg class="mark" style="width:30px;height:30px"><use href="#mark-clean"/></svg><div class="wp" style="font-size:1.3rem">Wild Path</div></div>
+        </div>
+        <div class="place"><span class="cap">Watermark</span>
+          <svg class="mark watermark"><use href="#mark-clean"/></svg>
+          <div class="wp" style="font-size:1.5rem; position:relative; z-index:1">Wild Path</div>
+        </div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · Logo</div>
+    </div>
+  </section>
+
+  <!-- ============================ 12 · COLOR TREATMENTS · WORDMARK ============================ -->
+  <section class="slide" data-title="Color treatments — wordmark">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · Logo · Wordmark</span></div>
+        <h2 class="h2 sm">Color Treatments: Wordmark</h2>
+        <p class="intro">Just the wordmark and tagline — for tight spaces, social handles, and anywhere the mark would crowd. It holds up across the palette.</p>
+      </div>
+      <div class="treat-grid rise">
+        <div class="treat" style="background:#FBF7EE; color:#21201D">
+          <div class="wlock"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div>
+          <span class="cap" style="color:#655D56">Ink on paper · primary</span>
+        </div>
+        <div class="treat" style="background:#F3E0B2; color:#21201D">
+          <div class="wlock"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div>
+          <span class="cap" style="color:#655D56">On Cream Sand band</span>
+        </div>
+        <div class="treat" style="background:#FBF7EE; color:#C9AE6B">
+          <div class="wlock"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div>
+          <span class="cap" style="color:#655D56">Ochre on paper · accent</span>
+        </div>
+        <div class="treat" style="background:#21201D; color:#F3E0B2">
+          <div class="wlock"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div>
+          <span class="cap" style="color:rgba(251,247,238,.6)">Cream on ink · reversed</span>
+        </div>
+        <div class="treat" style="background:#655D56; color:#FBF7EE">
+          <div class="wlock"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div>
+          <span class="cap" style="color:rgba(251,247,238,.7)">On Trail Taupe</span>
+        </div>
+        <div class="treat" style="background:#21201D; color:#E7A99E">
+          <div class="wlock"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div>
+          <span class="cap" style="color:rgba(251,247,238,.6)">Clay on ink · accent</span>
+        </div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · Logo</div>
+    </div>
+  </section>
+
+  <!-- ============================ 13 · COLOR TREATMENTS · PRIMARY LOCKUP ============================ -->
+  <section class="slide" data-title="Color treatments — primary lockup">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · Logo · Primary lockup</span></div>
+        <h2 class="h2 sm">Color Treatments: Primary Lockup</h2>
+        <p class="intro">The mark, wordmark, and tagline locked up horizontally — the default. Shown across warm paper, ink, and the warm tones.</p>
+      </div>
+      <div class="treat-grid rise">
+        <div class="treat" style="background:#FBF7EE; color:#21201D">
+          <div class="hlock"><svg class="mark" style="width:34px;height:34px"><use href="#mark-clean"/></svg><div class="hl-text"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div></div>
+          <span class="cap" style="color:#655D56">Ink on paper · primary</span>
+        </div>
+        <div class="treat" style="background:#FBF7EE; color:#21201D">
+          <div class="hlock"><svg class="mark" style="width:34px;height:34px;color:#C9AE6B"><use href="#mark-clean"/></svg><div class="hl-text"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div></div>
+          <span class="cap" style="color:#655D56">Ochre mark on paper</span>
+        </div>
+        <div class="treat" style="background:#F3E0B2; color:#21201D">
+          <div class="hlock"><svg class="mark" style="width:34px;height:34px"><use href="#mark-clean"/></svg><div class="hl-text"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div></div>
+          <span class="cap" style="color:#655D56">On Cream Sand band</span>
+        </div>
+        <div class="treat" style="background:#21201D; color:#F3E0B2">
+          <div class="hlock"><svg class="mark" style="width:34px;height:34px"><use href="#mark-clean"/></svg><div class="hl-text"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div></div>
+          <span class="cap" style="color:rgba(251,247,238,.6)">Cream on ink · reversed</span>
+        </div>
+        <div class="treat" style="background:#655D56; color:#FBF7EE">
+          <div class="hlock"><svg class="mark" style="width:34px;height:34px"><use href="#mark-clean"/></svg><div class="hl-text"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div></div>
+          <span class="cap" style="color:rgba(251,247,238,.7)">On Trail Taupe</span>
+        </div>
+        <div class="treat" style="background:#21201D; color:#FBF7EE">
+          <div class="hlock"><svg class="mark" style="width:34px;height:34px;color:#E7A99E"><use href="#mark-clean"/></svg><div class="hl-text"><span class="wp">Wild Path</span><span class="tl">Outdoor Physical Therapy</span></div></div>
+          <span class="cap" style="color:rgba(251,247,238,.6)">Clay mark on ink</span>
+        </div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · Logo</div>
+    </div>
+  </section>
+
+  <!-- ============================ 16 · ICONOGRAPHY (Phosphor) ============================ -->
+  <section class="slide" data-title="Wayfinding marks">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="icon-head">
+          <div>
+            <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · Icons · Phosphor</span></div>
+            <h2 class="h2 sm" style="margin-top:10px">Wayfinding Marks</h2>
+          </div>
+          <p class="note"><b>Phosphor</b> is the icon system — a free, open-source library with a clean, consistent line. One weight, geometric and friendly, used as wayfinding marks for services, values, and sections.</p>
+        </div>
+      </div>
+      <div class="icon-grid rise">
+        <div class="icon-cell"><i class="ph ph-mountains"></i></div>
+        <div class="icon-cell"><i class="ph ph-person-simple-hike"></i></div>
+        <div class="icon-cell"><i class="ph ph-bicycle"></i></div>
+        <div class="icon-cell"><i class="ph ph-person-simple-swim"></i></div>
+        <div class="icon-cell"><i class="ph ph-footprints"></i></div>
+        <div class="icon-cell"><i class="ph ph-compass"></i></div>
+        <div class="icon-cell"><i class="ph ph-tree"></i></div>
+        <div class="icon-cell"><i class="ph ph-heartbeat"></i></div>
+        <div class="icon-cell"><i class="ph ph-barbell"></i></div>
+        <div class="icon-cell"><i class="ph ph-tent"></i></div>
+        <div class="icon-cell"><i class="ph ph-waves"></i></div>
+        <div class="icon-cell"><i class="ph ph-sun-horizon"></i></div>
+      </div>
+      <div class="treat-label rise">Color treatments</div>
+      <div class="icon-treats rise">
+        <div class="icon-treat" style="background:#fff; color:#21201D"><i class="ph ph-compass"></i><span class="cap" style="color:#655D56">Ink · default</span></div>
+        <div class="icon-treat" style="background:#FBF7EE; color:#C9AE6B"><i class="ph ph-mountains"></i><span class="cap" style="color:#655D56">Gold ochre</span></div>
+        <div class="icon-treat" style="background:#FBF7EE; color:#655D56"><i class="ph ph-footprints"></i><span class="cap" style="color:#655D56">Trail taupe</span></div>
+        <div class="icon-treat" style="background:#F3E0B2; color:#E7A99E"><i class="ph ph-heartbeat"></i><span class="cap" style="color:#655D56">Clay on sand</span></div>
+        <div class="icon-treat" style="background:#21201D; color:#F3E0B2"><i class="ph ph-tree"></i><span class="cap" style="color:rgba(251,247,238,.65)">Cream on ink</span></div>
+        <div class="icon-treat" style="background:#21201D; color:#C9AE6B"><i class="ph ph-sun-horizon"></i><span class="cap" style="color:rgba(251,247,238,.65)">Gold on ink</span></div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · Icons</div>
+    </div>
+  </section>
+
+  <!-- ============================ 17 · VISUAL LANGUAGE ============================ -->
+  <section class="slide" data-title="The ownable system">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · Visual language</span></div>
+        <h2 class="h2 sm">The Ownable System</h2>
+        <p class="intro">Four design moves carry the look — distinctive enough to be WildPath at a glance, warm enough to invite everyone.</p>
+      </div>
+      <div class="vl-grid rise">
+        <div class="vl">
+          <svg class="ico" viewBox="0 0 96 78" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 64 C30 64 30 40 48 40 S66 56 92 56" stroke="#655D56" stroke-width="1.6" opacity=".5"/>
+            <path d="M4 54 C30 54 30 28 48 28 S66 46 92 46" stroke="#C9AE6B" stroke-width="2"/>
+            <path d="M4 44 C30 44 30 16 48 16 S66 36 92 36" stroke="#655D56" stroke-width="1.6" opacity=".5"/>
+            <path d="M4 72 C30 72 30 52 48 52 S66 66 92 66" stroke="#655D56" stroke-width="1.6" opacity=".35"/>
+          </svg>
+          <div><h4>Contour lines</h4><p>Fine topographic lines are the core, ownable language — wrapping photos, filling backgrounds, forming dividers, threading beneath the wordmark.</p></div>
+        </div>
+        <div class="vl">
+          <svg class="ico" viewBox="0 0 96 78" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs><clipPath id="lp"><text x="48" y="56" font-family="Georgia, serif" font-weight="700" font-size="58" text-anchor="middle">W</text></clipPath></defs>
+            <rect x="6" y="8" width="84" height="62" rx="4" fill="#C9AE6B" opacity=".25"/>
+            <g clip-path="url(#lp)"><rect x="6" y="6" width="84" height="66" fill="#655D56"/><path d="M0 50 C30 30 60 60 96 38" stroke="#FBF7EE" stroke-width="10" opacity=".5"/><path d="M0 64 C26 50 64 70 96 54" stroke="#C9AE6B" stroke-width="8"/></g>
+          </svg>
+          <div><h4>Masked cut-out type</h4><p>At hero scale, landscape photography lives inside the letterforms — the land literally inside the words. A special-occasion move only.</p></div>
+        </div>
+        <div class="vl">
+          <svg class="ico" viewBox="0 0 96 78" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6 70 L34 44 L52 56 L86 18" stroke="#C9AE6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 6"/>
+            <path d="M86 18 l-2 10 l11 -3 z" fill="#C9AE6B"/>
+            <circle cx="6" cy="70" r="4" fill="#655D56"/><circle cx="34" cy="44" r="3.5" fill="#655D56"/><circle cx="52" cy="56" r="3.5" fill="#655D56"/>
+          </svg>
+          <div><h4>The upward path</h4><p>Every page and every client journey walks uphill — you start at the bottom, WildPath walks you up. The contour system put to narrative work.</p></div>
+        </div>
+        <div class="vl">
+          <svg class="ico" viewBox="0 0 96 78" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="48" cy="39" r="32" stroke="#655D56" stroke-width="2"/>
+            <path d="M26 52 L42 28 L52 42 L60 32 L70 52 Z" fill="none" stroke="#C9AE6B" stroke-width="2.4" stroke-linejoin="round"/>
+            <circle cx="58" cy="26" r="3" fill="#C9AE6B"/>
+          </svg>
+          <div><h4>Retro national-park icons</h4><p>A geometric badge kit — ski, climb, trail-run, bike, peaks — drawn with national-park-poster bones, clean and modern.</p></div>
+        </div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · Visual language</div>
+    </div>
+  </section>
+
+  <!-- ============================ 18 · THE BADGE ============================ -->
+  <section class="slide" data-title="The badge">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Identity · The badge · A fun idea</span></div>
+        <h2 class="h2 sm">A National-Park Badge</h2>
+        <p class="intro">A merch-and-stamp version of the brand — the kind of patch you'd sew on a pack. Here's the national-park badge style we're after, and how WildPath would make it our own.</p>
+      </div>
+      <div class="badge-wrap rise">
+        <figure class="badge-ref">
+          <img src="assets/img/badge-reference.jpg" alt="Example national-park style adventure badges">
+          <figcaption>Reference only — the national-park badge style we're after (example art, not the final WildPath badge)</figcaption>
+        </figure>
+        <div class="badge-note">
+          <h4>Why it works</h4>
+          <p>The national-park badge is instant belonging — it says "you're part of something, and it lives outside." It turns the brand into merch, trailhead stickers, and a stamp the contour system already points toward.</p>
+          <div class="idea"><span style="color:var(--ochre)">✦</span><p><b>WildPath's badge would put Mt. Tabor at the center</b> — Brian's home hill. Best rendered from a <b>topographic map</b> of the butte or a custom illustration, not a stock photo. Brian can suggest the reference he likes.</p></div>
+        </div>
+      </div>
+      <div class="slidemark">WildPath Brand Guide · The badge</div>
+    </div>
+  </section>
+
+  <!-- ============================ 19 · PHOTO DIRECTION ============================ -->
+  <section class="slide" data-title="How the photos work">
+    <div class="photo-split">
+      <figure class="ph-img"><img src="assets/img/hero-trail.jpg" alt="Guide and client walking a forested Mt. Tabor trail"><figcaption>Giant landscape, tiny human</figcaption></figure>
+      <div class="ph-copy">
+        <div class="eyebrow-row rise"><span class="tick"></span><span class="kicker">Photography · Direction</span></div>
+        <h2 class="h2 sm rise" style="margin-top:12px">How the Photos Work</h2>
+        <div class="rulelist rise">
+          <div class="rl"><span class="rk">◆</span><div><h4>Giant landscape, tiny human</h4><p>The land is always bigger than the person — humility and awe, being part of nature, not conquering it.</p></div></div>
+          <div class="rl"><span class="rk">◆</span><div><h4>Documentary, not posed</h4><p>Lived-in moments: a guide and client mid-conversation, trail shoes on roots, a wide foggy trailhead.</p></div></div>
+          <div class="rl"><span class="rk">◆</span><div><h4>Natural light and grain</h4><p>Warm and filmic, magazine-style — human, never technical.</p></div></div>
+          <div class="rl"><span class="rk">◆</span><div><h4>Never clinical</h4><p>No medical imagery, no posed athletes, no blue foam pads. Real people of a wide range of ages on real trail.</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="slidemark" style="left:auto; right:72px; color:var(--taupe)">WildPath Brand Guide · Photography</div>
+  </section>
+
+  <!-- ============================ 20 · THE REAL SHOOT ============================ -->
+  <section class="slide" data-title="Why these frames">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Photography · The shoot</span></div>
+        <h2 class="h2 sm">Why These Frames</h2>
+      </div>
+      <div class="pgrid rise">
+        <div class="ptile"><img src="assets/img/hero-trail.jpg" alt="Two figures on a forested trail"><div class="pc"><b>The trailhead feel.</b> Two figures small against the firs — the hero frame.</div></div>
+        <div class="ptile"><img src="assets/img/session-2.jpg" alt="Brian reading footing on roots"><div class="pc"><b>Hands on real terrain.</b> Reading footing on roots, not a table.</div></div>
+        <div class="ptile"><img src="assets/img/coaching.jpg" alt="Brian coaching an older athlete with poles"><div class="pc"><b>Guide, not fixer.</b> Warmth, an older adventurer, a real goal.</div></div>
+        <div class="ptile"><img src="assets/img/session-1.jpg" alt="Brian assessing a runner by the reservoir"><div class="pc"><b>The movement detective.</b> Assessing load where it happens.</div></div>
+        <div class="ptile"><img src="assets/img/hero-stairs.jpg" alt="Two climbing stone stairs toward the sky"><div class="pc"><b>The upward path, made literal.</b></div></div>
+        <div class="ptile"><img src="assets/img/hero-stairs2.jpg" alt="Climbing a long stone staircase"><div class="pc"><b>Effort and elevation.</b> Earning the view.</div></div>
+      </div>
+      <p class="foot-note rise" style="margin-top:10px">Every frame earns its place against one rule: <b>real terrain, real ages, the land bigger than the person.</b></p>
+      <div class="slidemark">WildPath Brand Guide · Photography</div>
+    </div>
+  </section>
+
+  <!-- ============================ 21 · HERO MOMENT (full-bleed) ============================ -->
+  <section class="slide photo" data-title="The upward path">
+    <img class="bleed" src="assets/img/hero-stairs2.jpg" alt="Two people climbing a long stone staircase under blue sky">
+    <div class="photo-copy">
+      <div class="eyebrow-row rise"><span class="tick"></span><span class="kicker">Photography · In use</span></div>
+      <h2 class="big rise" style="margin-top:14px">The brand walks you up.</h2>
+      <p class="sub rise">One frame, full-bleed: effort, elevation, the view you're climbing toward. The upward-path narrative as a single image — exactly how a hero section should feel.</p>
+    </div>
+    <div class="slidemark">WildPath Brand Guide · Photography</div>
+  </section>
+
+  <!-- ============================ AI IMAGERY · the question ============================ -->
+  <section class="slide" data-title="AI imagery — over to you">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Photography · AI imagery</span></div>
+        <h2 class="h2 sm">AI Imagery — What Else Would Help?</h2>
+        <p class="intro">AI now lets us create key images we can't easily shoot — portraits, studio scenes, atmospheric trail b-roll — all matched to WildPath's light and grain. The next few slides are a first batch I generated.</p>
+      </div>
+      <div class="ask-q rise">
+        <div class="ql">"Are there other images you'd want me to generate that would be super key to have?"</div>
+        <div class="qsub">— No rush. Sit with it after we meet; I'll be thinking on it too.</div>
+      </div>
+      <div class="ai-note2 rise"><span style="color:var(--ochre)">✦</span><p><b>Used transparently</b> — to explore and fill real gaps, never to fake the work. We swap in real captures whenever we shoot them.</p></div>
+      <div class="slidemark">WildPath Brand Guide · AI imagery</div>
+    </div>
+  </section>
+
+  <!-- ============================ AI IMAGERY · on the trail ============================ -->
+  <section class="slide" data-title="AI imagery — on the trail">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Photography · AI imagery</span></div>
+        <h2 class="h2 sm">On the Trail</h2>
+      </div>
+      <div class="ai-show c3 rise">
+        <figure><img src="assets/img/ai-01.jpg" alt="Two people trail running on a forest path"></figure>
+        <figure><img src="assets/img/ai-03.jpg" alt="A guide and a member walking toward the light, mid-conversation"></figure>
+        <figure><img src="assets/img/ai-06.jpg" alt="A guide and a member at a ridge viewpoint"></figure>
+      </div>
+      <div class="ai-tagrow rise"><span class="ai-pill">AI-generated</span><span style="font-size:.82rem;color:var(--taupe)">Documentary trail moments — a guide and a member, the land bigger than the people.</span></div>
+      <div class="slidemark">WildPath Brand Guide · AI imagery</div>
+    </div>
+  </section>
+
+  <!-- ============================ AI IMAGERY · guide & studio ============================ -->
+  <section class="slide" data-title="AI imagery — guide & studio">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Photography · AI imagery</span></div>
+        <h2 class="h2 sm">The Guide &amp; the Studio</h2>
+      </div>
+      <div class="ai-show c3 rise">
+        <figure><img src="assets/img/ai-05.jpg" alt="Portrait of Brian on the trail"></figure>
+        <figure><img src="assets/img/ai-07.jpg" alt="Brian and a member talking in the studio"></figure>
+        <figure><img src="assets/img/ai-08.jpg" alt="Brian planning with a member at the whiteboard"></figure>
+      </div>
+      <div class="ai-tagrow rise"><span class="ai-pill">AI-generated</span><span style="font-size:.82rem;color:var(--taupe)">The human face, and the studio where we zoom in when precision matters.</span></div>
+      <div class="slidemark">WildPath Brand Guide · AI imagery</div>
+    </div>
+  </section>
+
+  <!-- ============================ AI IMAGERY · the land ============================ -->
+  <section class="slide" data-title="AI imagery — the land">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Photography · AI imagery</span></div>
+        <h2 class="h2 sm">The Land</h2>
+      </div>
+      <div class="ai-show c2 rise">
+        <figure><img src="assets/img/ai-15.jpg" alt="Sunrise over forested ridges with Mt. Hood in the distance"></figure>
+        <figure><img src="assets/img/ai-13.jpg" alt="A foggy forested valley with a small figure"></figure>
+      </div>
+      <div class="ai-tagrow rise"><span class="ai-pill">AI-generated</span><span style="font-size:.82rem;color:var(--taupe)">Atmospheric PNW b-roll — fog, ridgelines, and Mt. Hood for hero and section moments.</span></div>
+      <div class="slidemark">WildPath Brand Guide · AI imagery</div>
+    </div>
+  </section>
+
+  <!-- ============================ 23 · THE DECISION ============================ -->
+  <section class="slide" data-title="Choose your direction">
+    <div class="pad tight">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">The decision · Your website</span></div>
+        <h2 class="h2 sm">Now, the One Call That's Yours</h2>
+        <p class="intro">The brand is built. Here's where it comes alive — three takes on the same direction, <b>same content, same brand, different personality.</b> Pick the one that feels most like WildPath.</p>
+      </div>
+      <div class="dgrid rise">
+        <a class="dcard" href="http://localhost:8791/field-journal-v1.html" target="_blank" rel="noopener">
+          <img class="thumb" src="assets/img/site-v1.jpg" alt="Field Journal website option">
+          <div class="db"><div class="dv-no">Option 1</div><div class="dn">The Field Journal</div><div class="dl">Tactile and personal: tilted prints, washi tape, handwritten captions, paper grain. The warmest, most hand-made.</div><span class="dview">View live <span class="arr">→</span></span></div>
+        </a>
+        <a class="dcard" href="http://localhost:8791/field-journal-v2.html" target="_blank" rel="noopener">
+          <img class="thumb" src="assets/img/site-v2.jpg" alt="Living Map website option">
+          <div class="db"><div class="dv-no">Option 2</div><div class="dn">The Living Map</div><div class="dl">A poster-scale wordmark over a topographic map that moves with the cursor. The most modern, most "wow."</div><span class="dview">View live <span class="arr">→</span></span></div>
+        </a>
+        <a class="dcard" href="http://localhost:8791/field-journal-v3.html" target="_blank" rel="noopener">
+          <img class="thumb" src="assets/img/site-v3.jpg" alt="Magazine website option">
+          <div class="db"><div class="dv-no">Option 3</div><div class="dn">The Magazine</div><div class="dl">Full-bleed photography, white type, heritage-athletic confidence. The most editorial, most premium.</div><span class="dview">View live <span class="arr">→</span></span></div>
+        </a>
+      </div>
+      <p class="foot-note rise" style="margin-top:16px">All three share the brand to the pixel. This is about <b>feel</b> — which one is WildPath?</p>
+      <div class="slidemark">WildPath Brand Guide · The decision</div>
+    </div>
+  </section>
+
+  <!-- ============================ 24 · CLOSE (ink) ============================ -->
+  <section class="slide ink" data-title="Close">
+    <div class="pad">
+      <div class="close-grid">
+        <div class="rise">
+          <div class="eyebrow-row"><span class="tick"></span><span class="kicker">WildPath · Brand Guide v1</span></div>
+          <p class="manifesto" style="margin-top:18px">We don't come alive in clinics. We come alive in the rain, on the trail, in the mountains.</p>
+          <p class="reimagined">Physical therapy, reimagined in the terrain of Mt. Tabor.</p>
+          <div class="next">
+            <div class="nx"><span class="nn">1</span><p>You pick a direction.</p></div>
+            <div class="nx"><span class="nn">2</span><p>I build the full site on it.</p></div>
+            <div class="nx"><span class="nn">3</span><p>We launch and start filling the roster.</p></div>
+          </div>
+          <div class="signoff">
+            <div class="ln">— Let's explore what's possible.</div>
+            <div class="by">Built by Michael Henry for Brian Yellin, DPT · June 2026</div>
+          </div>
+        </div>
+        <div class="close-logo rise">
+          <svg class="mark"><use href="#mark-clean"/></svg>
+          <span class="wp">Wild Path</span>
+          <span class="tl">Outdoor Physical Therapy</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 25 · OVER TO YOU ============================ -->
+  <section class="slide" data-title="Over to you">
+    <div class="pad">
+      <div class="head-block rise">
+        <div class="eyebrow-row"><span class="tick"></span><span class="kicker">Discussion · Over to you</span></div>
+        <h2 class="h2 sm">Over to You</h2>
+        <p class="intro">The brand is a starting point, not a verdict — it's built to evolve as you and your clients shape it. Before we build, here's what I'd love to hear:</p>
+      </div>
+      <div class="qlist rise">
+        <div class="qrow"><span class="qi"><i class="ph ph-heart"></i></span><div class="qt">What do you love so far?</div></div>
+        <div class="qrow"><span class="qi"><i class="ph ph-pencil-simple"></i></span><div class="qt">What could be better — anything that feels off or not-quite-you?</div></div>
+        <div class="qrow"><span class="qi"><i class="ph ph-lightbulb"></i></span><div class="qt">Any ideas I haven't thought of yet?</div></div>
+        <div class="qrow"><span class="qi"><i class="ph ph-map-trifold"></i></span><div class="qt">What really speaks to Mt. Tabor?<small>A photo, a map, a trail, a phrase, or a memory worth building around.</small></div></div>
+        <div class="qrow"><span class="qi"><i class="ph ph-compass"></i></span><div class="qt">Which of the three directions feels most like WildPath to you?</div></div>
+      </div>
+      <p class="q-close rise">— No wrong answers. Let's talk it through.</p>
+      <div class="slidemark">WildPath Brand Guide · Over to you</div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============================ CHROME ============================ -->
+<div class="chrome brand"><b>Wild Path</b> &nbsp;·&nbsp; Brand Guide</div>
+<div class="chrome counter">
+  <button class="navbtn" id="prev" aria-label="Previous slide">‹</button>
+  <span class="num"><b id="cur">01</b> / <span id="total">32</span></span>
+  <button class="navbtn" id="next" aria-label="Next slide">›</button>
+</div>
+<div class="hint" id="hint">Use ← → or space to navigate</div>
+
+<script src="js/deck.js"></script>
+</body>
+</html>
